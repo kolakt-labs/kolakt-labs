@@ -1,16 +1,23 @@
-## Hi there 👋
+# Kolakt Labs 🥼
 
-<!--
-**kolakt-labs/kolakt-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Local-first tools. Built to stay quiet.
 
-Here are some ideas to get you started:
+We build lightweight, privacy-first software that runs directly on your machine—zero cloud lock-in, zero tracking, and no recurring subscriptions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Website:** [kolaktstudio.pages.dev](https://kolaktstudio.pages.dev/)
+- **Support:** kolakt.labs@gmail.com
+
+## Tools ⛏️
+
+### Email Tools 📧
+
+- **[Frame2Mail](https://www.figma.com/@frame2mail)** — *Figma Plugin · Free + $29 One-Time Pro*
+  Convert existing Figma Auto-Layout frames into responsive, Outlook-safe HTML and MJML emails directly inside Figma. 100% local processing.
+- **[Gmail 102 KB Clipping & Email HTML Checker](https://email-clipping-checker.frame2mail-support.workers.dev/)** — *Web Utility · Free*
+  Instant UTF-8 byte gauge against Gmail's 102 KB limit, 5 automated HTML audit checks, and a script-disabled Desktop, Mobile & Dark Mode preview running entirely in the browser.
+
+## Principles 🔏
+
+- **Local-First:** Processing happens in your browser or desktop app.
+- **No Subscriptions:** Free core utilities and straightforward one-time licenses.
+- **Zero Tracking:** No cookies, no ad pixels, no invasive telemetry.
