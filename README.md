@@ -22,4 +22,4 @@ We build lightweight, privacy-first software that runs directly on your machineâ
 
 - **Local-First:** Processing happens in your browser or desktop app.
 - **No Subscriptions:** Free core utilities and straightforward one-time licenses.
-- **Zero Tracking:** No cookies, no ad pixels, no invasive telemetry.
+- **Zero cookies, zero tracking, zero file uploads.** Full terms: [Legal & Terms](https://kolaktstudio.pages.dev/legal.html).
